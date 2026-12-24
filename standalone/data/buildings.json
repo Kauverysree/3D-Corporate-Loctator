@@ -1,0 +1,2351 @@
+{
+ "b-mxvc5h5k": {
+  "floors": [
+   {
+    "d": 20,
+    "doors": [
+     {
+      "kind": "door",
+      "w": 0.8,
+      "x": -9.8,
+      "z": -5.4
+     },
+     {
+      "kind": "door",
+      "w": 0.8,
+      "x": -4.4,
+      "z": -5.4
+     },
+     {
+      "kind": "door",
+      "w": 0.8,
+      "x": 1.9,
+      "z": -5.4
+     },
+     {
+      "kind": "door",
+      "w": 0.8,
+      "x": 10,
+      "z": -5.4
+     },
+     {
+      "kind": "door",
+      "w": 0.8,
+      "x": 10.9,
+      "z": -8.4
+     },
+     {
+      "kind": "door",
+      "w": 0.8,
+      "x": 11.4,
+      "z": -5.4
+     },
+     {
+      "kind": "door",
+      "w": 0.8,
+      "x": -8.7,
+      "z": 5.9
+     },
+     {
+      "kind": "door",
+      "w": 0.8,
+      "x": 8.5,
+      "z": 5.9
+     },
+     {
+      "kind": "dock",
+      "w": 5,
+      "x": -0.1,
+      "z": 10
+     }
+    ],
+    "equipment": [],
+    "id": "gf",
+    "name": "Ground Floor",
+    "plan": {
+     "aspect": 0.6666666666666666,
+     "asset": "21e2f0104c0d1c9874078c39c542a1fb",
+     "show": false
+    },
+    "racks": [
+     {
+      "axis": "x",
+      "len": 9.25,
+      "levels": 4,
+      "name": "A",
+      "sides": 2,
+      "stage": 0,
+      "x": -8,
+      "z": -1.5
+     },
+     {
+      "axis": "x",
+      "len": 9.25,
+      "levels": 4,
+      "name": "B",
+      "sides": 2,
+      "stage": 1,
+      "x": -8,
+      "z": 3.5
+     },
+     {
+      "axis": "x",
+      "len": 9.75,
+      "levels": 4,
+      "name": "C",
+      "sides": 2,
+      "stage": 2,
+      "x": 7.5,
+      "z": -1.5
+     },
+     {
+      "axis": "x",
+      "len": 9.75,
+      "levels": 4,
+      "name": "D",
+      "sides": 2,
+      "stage": 3,
+      "x": 7.5,
+      "z": 3.5
+     }
+    ],
+    "rooms": [
+     {
+      "kind": "office",
+      "name": "Office",
+      "x0": -15,
+      "x1": -9,
+      "z0": -10,
+      "z1": -5.4
+     },
+     {
+      "kind": "meeting",
+      "name": "Meeting Room",
+      "x0": -9,
+      "x1": -3.5,
+      "z0": -10,
+      "z1": -5.4
+     },
+     {
+      "kind": "room",
+      "name": "QC / Inspection",
+      "x0": -3.5,
+      "x1": 2.8,
+      "z0": -10,
+      "z1": -5.4
+     },
+     {
+      "kind": "room",
+      "name": "Packing",
+      "x0": 2.8,
+      "x1": 10.9,
+      "z0": -10,
+      "z1": -5.4
+     },
+     {
+      "kind": "room",
+      "name": "Toilet (M)",
+      "x0": 10.9,
+      "x1": 15,
+      "z0": -10,
+      "z1": -7.6
+     },
+     {
+      "kind": "room",
+      "name": "Toilet (F)",
+      "x0": 10.9,
+      "x1": 15,
+      "z0": -7.6,
+      "z1": -5.4
+     },
+     {
+      "kind": "room",
+      "name": "Receiving (Inward)",
+      "x0": -15,
+      "x1": -7.7,
+      "z0": 5.9,
+      "z1": 10
+     },
+     {
+      "kind": "room",
+      "name": "Dispatch (Outward)",
+      "x0": 7.6,
+      "x1": 15,
+      "z0": 5.9,
+      "z1": 10
+     }
+    ],
+    "stairs": [
+     {
+      "dir": "n",
+      "len": 5.32,
+      "w": 1.4,
+      "x": 14.1,
+      "z": 4.2
+     }
+    ],
+    "w": 30,
+    "wallH": 3,
+    "walls": [
+     [
+      -15,
+      -10,
+      15,
+      -10
+     ],
+     [
+      15,
+      -10,
+      15,
+      10
+     ],
+     [
+      15,
+      10,
+      -15,
+      10
+     ],
+     [
+      -15,
+      10,
+      -15,
+      -10
+     ],
+     [
+      -15,
+      -5.4,
+      15,
+      -5.4
+     ],
+     [
+      -9,
+      -10,
+      -9,
+      -5.4
+     ],
+     [
+      -3.5,
+      -10,
+      -3.5,
+      -5.4
+     ],
+     [
+      2.8,
+      -10,
+      2.8,
+      -5.4
+     ],
+     [
+      10.9,
+      -10,
+      10.9,
+      -5.4
+     ],
+     [
+      10.9,
+      -7.6,
+      15,
+      -7.6
+     ],
+     [
+      -15,
+      5.9,
+      -7.7,
+      5.9
+     ],
+     [
+      -7.7,
+      5.9,
+      -7.7,
+      10
+     ],
+     [
+      7.6,
+      5.9,
+      15,
+      5.9
+     ],
+     [
+      7.6,
+      5.9,
+      7.6,
+      10
+     ]
+    ]
+   },
+   {
+    "d": 20,
+    "doors": [
+     {
+      "kind": "fire",
+      "w": 1.4,
+      "x": 15,
+      "z": 7.8
+     }
+    ],
+    "equipment": [],
+    "id": "ff",
+    "name": "First Floor",
+    "racks": [
+     {
+      "axis": "x",
+      "len": 9.25,
+      "levels": 4,
+      "name": "E",
+      "sides": 2,
+      "stage": 1,
+      "x": -7.5,
+      "z": 0
+     },
+     {
+      "axis": "x",
+      "len": 9.25,
+      "levels": 4,
+      "name": "F",
+      "sides": 2,
+      "stage": 1,
+      "x": -7.5,
+      "z": 5.5
+     },
+     {
+      "axis": "x",
+      "len": 9.75,
+      "levels": 4,
+      "name": "G",
+      "sides": 2,
+      "stage": 2,
+      "x": 7,
+      "z": 0
+     },
+     {
+      "axis": "x",
+      "len": 9.75,
+      "levels": 4,
+      "name": "H",
+      "sides": 2,
+      "stage": 3,
+      "x": 7,
+      "z": 5.5
+     }
+    ],
+    "rooms": [
+     {
+      "kind": "office",
+      "name": "Admin Office",
+      "x0": -15,
+      "x1": -8,
+      "z0": -10,
+      "z1": -5
+     },
+     {
+      "kind": "meeting",
+      "name": "Training Room",
+      "x0": -8,
+      "x1": -1,
+      "z0": -10,
+      "z1": -5
+     },
+     {
+      "kind": "room",
+      "name": "Records Room",
+      "x0": -1,
+      "x1": 7,
+      "z0": -10,
+      "z1": -5
+     },
+     {
+      "door": "s",
+      "kind": "restroom",
+      "name": "Restroom",
+      "x0": 11,
+      "x1": 15,
+      "z0": -10,
+      "z1": -5
+     }
+    ],
+    "safety": [
+     {
+      "face": "e",
+      "id": "FE-B11",
+      "note": "West wall",
+      "type": "ABC dry powder, 6 kg",
+      "x": -15,
+      "z": 2
+     },
+     {
+      "face": "w",
+      "id": "FE-B12",
+      "note": "Near the stairs",
+      "type": "CO2, 4.5 kg",
+      "x": 15,
+      "z": -4
+     }
+    ],
+    "w": 30,
+    "wallH": 3,
+    "walls": [
+     [
+      -15,
+      -10,
+      15,
+      -10
+     ],
+     [
+      15,
+      -10,
+      15,
+      10
+     ],
+     [
+      15,
+      10,
+      -15,
+      10
+     ],
+     [
+      -15,
+      10,
+      -15,
+      -10
+     ]
+    ],
+    "windows": [
+     {
+      "w": 2.4,
+      "x": -11,
+      "z": 10
+     },
+     {
+      "w": 2.4,
+      "x": -5,
+      "z": 10
+     },
+     {
+      "w": 2.4,
+      "x": 1,
+      "z": 10
+     },
+     {
+      "w": 2.4,
+      "x": 7,
+      "z": 10
+     },
+     {
+      "w": 2.4,
+      "x": 12,
+      "z": 10
+     }
+    ]
+   }
+  ],
+  "name": "Block B",
+  "office": "Corporate Office-T",
+  "pos": {
+   "x": 42,
+   "z": 0
+  },
+  "published": true,
+  "stages": [
+   "Received",
+   "In process",
+   "Quality check",
+   "Finished"
+  ]
+ },
+ "block-a": {
+  "empBase": 2100,
+  "extBase": 4000,
+  "floors": [
+   {
+    "d": 22,
+    "doors": [
+     {
+      "kind": "door",
+      "w": 2.2,
+      "x": 0,
+      "z": 11
+     },
+     {
+      "kind": "fire",
+      "w": 1.4,
+      "x": 17,
+      "z": -2
+     }
+    ],
+    "equipment": [
+     {
+      "d": 0.8,
+      "h": 1.1,
+      "kind": "reception",
+      "name": "Reception",
+      "w": 2.6,
+      "x": -1.6,
+      "z": 7.4
+     }
+    ],
+    "id": "gf",
+    "name": "Ground Floor",
+    "racks": [],
+    "rooms": [
+     {
+      "door": "s",
+      "kind": "cabin",
+      "name": "E1",
+      "seats": 4,
+      "x0": -17,
+      "x1": -13,
+      "z0": -11,
+      "z1": -6.5
+     },
+     {
+      "door": "s",
+      "kind": "cabin",
+      "name": "E2",
+      "seats": 4,
+      "x0": -13,
+      "x1": -9,
+      "z0": -11,
+      "z1": -6.5
+     },
+     {
+      "door": "s",
+      "kind": "cabin",
+      "name": "E3",
+      "seats": 4,
+      "x0": -9,
+      "x1": -5,
+      "z0": -11,
+      "z1": -6.5
+     },
+     {
+      "door": "s",
+      "kind": "pantry",
+      "name": "Pantry",
+      "seats": 0,
+      "x0": -5,
+      "x1": 1,
+      "z0": -11,
+      "z1": -6.5
+     },
+     {
+      "door": "s",
+      "kind": "cabin",
+      "name": "F1",
+      "seats": 4,
+      "x0": 1,
+      "x1": 5,
+      "z0": -11,
+      "z1": -6.5
+     },
+     {
+      "door": "s",
+      "kind": "cabin",
+      "name": "F2",
+      "seats": 4,
+      "x0": 5,
+      "x1": 9,
+      "z0": -11,
+      "z1": -6.5
+     },
+     {
+      "door": "s",
+      "kind": "cabin",
+      "name": "F3",
+      "seats": 4,
+      "x0": 9,
+      "x1": 13,
+      "z0": -11,
+      "z1": -6.5
+     },
+     {
+      "door": "s",
+      "kind": "manager",
+      "name": "Manager Room 1",
+      "seats": 0,
+      "x0": 13,
+      "x1": 17,
+      "z0": -11,
+      "z1": -6.5
+     },
+     {
+      "door": "n",
+      "kind": "cabin",
+      "name": "G1",
+      "seats": 4,
+      "x0": -15,
+      "x1": -11,
+      "z0": -4.2,
+      "z1": 0.3
+     },
+     {
+      "door": "n",
+      "kind": "cabin",
+      "name": "G2",
+      "seats": 4,
+      "x0": -11,
+      "x1": -7,
+      "z0": -4.2,
+      "z1": 0.3
+     },
+     {
+      "door": "s",
+      "kind": "meeting",
+      "name": "Meeting Room 1",
+      "seats": 0,
+      "x0": -7,
+      "x1": -1,
+      "z0": -4.2,
+      "z1": 0.3
+     },
+     {
+      "door": "n",
+      "kind": "cabin",
+      "name": "H1",
+      "seats": 4,
+      "x0": 1,
+      "x1": 5,
+      "z0": -4.2,
+      "z1": 0.3
+     },
+     {
+      "door": "n",
+      "kind": "cabin",
+      "name": "H2",
+      "seats": 4,
+      "x0": 5,
+      "x1": 9,
+      "z0": -4.2,
+      "z1": 0.3
+     },
+     {
+      "door": "n",
+      "kind": "cabin",
+      "name": "H3",
+      "seats": 4,
+      "x0": 9,
+      "x1": 13,
+      "z0": -4.2,
+      "z1": 0.3
+     },
+     {
+      "door": "n",
+      "kind": "manager",
+      "name": "Manager Room 2",
+      "seats": 0,
+      "x0": -17,
+      "x1": -11,
+      "z0": 5,
+      "z1": 11
+     },
+     {
+      "door": "e",
+      "kind": "meeting",
+      "name": "Visitor Room",
+      "seats": 0,
+      "x0": -11,
+      "x1": -5,
+      "z0": 5,
+      "z1": 11
+     },
+     {
+      "door": "n",
+      "kind": "meeting",
+      "name": "Interview Room",
+      "seats": 0,
+      "x0": 5,
+      "x1": 10,
+      "z0": 5,
+      "z1": 11
+     },
+     {
+      "door": "n",
+      "kind": "restroom",
+      "name": "Restroom (Men)",
+      "seats": 0,
+      "x0": 10,
+      "x1": 13.5,
+      "z0": 5,
+      "z1": 11
+     },
+     {
+      "door": "n",
+      "kind": "restroom",
+      "name": "Restroom (Women)",
+      "seats": 0,
+      "x0": 13.5,
+      "x1": 17,
+      "z0": 5,
+      "z1": 11
+     }
+    ],
+    "safety": [
+     {
+      "face": "n",
+      "id": "FE-A01",
+      "note": "Beside the main entrance",
+      "type": "ABC dry powder, 6 kg",
+      "x": -4.6,
+      "z": 11
+     },
+     {
+      "face": "w",
+      "id": "FE-A02",
+      "note": "Beside the fire exit",
+      "type": "ABC dry powder, 6 kg",
+      "x": 17,
+      "z": -4
+     },
+     {
+      "face": "e",
+      "id": "FE-A03",
+      "note": "West corridor",
+      "type": "ABC dry powder, 6 kg",
+      "x": -17,
+      "z": 2.2
+     },
+     {
+      "face": "s",
+      "id": "FE-A04",
+      "note": "Inside the pantry",
+      "type": "CO2, 4.5 kg",
+      "x": -3,
+      "z": -11
+     }
+    ],
+    "stairs": [
+     {
+      "dir": "n",
+      "len": 5.32,
+      "w": 1.4,
+      "x": 4.3,
+      "z": 9.5
+     }
+    ],
+    "w": 34,
+    "wallH": 3,
+    "walls": [
+     [
+      -17,
+      -11,
+      17,
+      -11
+     ],
+     [
+      17,
+      -11,
+      17,
+      11
+     ],
+     [
+      17,
+      11,
+      -17,
+      11
+     ],
+     [
+      -17,
+      11,
+      -17,
+      -11
+     ]
+    ],
+    "windows": [
+     {
+      "w": 1.8,
+      "x": -15,
+      "z": -11
+     },
+     {
+      "w": 1.8,
+      "x": -11,
+      "z": -11
+     },
+     {
+      "w": 1.8,
+      "x": -7,
+      "z": -11
+     },
+     {
+      "w": 1.8,
+      "x": -3,
+      "z": -11
+     },
+     {
+      "w": 1.8,
+      "x": 3,
+      "z": -11
+     },
+     {
+      "w": 1.8,
+      "x": 7,
+      "z": -11
+     },
+     {
+      "w": 1.8,
+      "x": 11,
+      "z": -11
+     },
+     {
+      "w": 1.8,
+      "x": 15,
+      "z": -11
+     },
+     {
+      "w": 1.8,
+      "x": -14,
+      "z": 11
+     },
+     {
+      "w": 1.8,
+      "x": -8,
+      "z": 11
+     },
+     {
+      "w": 1.8,
+      "x": -3.5,
+      "z": 11
+     },
+     {
+      "w": 1.8,
+      "x": 7.5,
+      "z": 11
+     },
+     {
+      "w": 1.8,
+      "x": -17,
+      "z": -8.8
+     },
+     {
+      "w": 1.8,
+      "x": -17,
+      "z": -1.8
+     },
+     {
+      "w": 1.8,
+      "x": -17,
+      "z": 8
+     },
+     {
+      "w": 1.8,
+      "x": 17,
+      "z": -8.8
+     },
+     {
+      "w": 1.8,
+      "x": 17,
+      "z": 2
+     }
+    ]
+   },
+   {
+    "d": 22,
+    "doors": [
+     {
+      "kind": "fire",
+      "w": 1.4,
+      "x": 17,
+      "z": -2
+     }
+    ],
+    "equipment": [],
+    "id": "ff",
+    "name": "First Floor",
+    "racks": [],
+    "rooms": [
+     {
+      "door": "s",
+      "kind": "manager",
+      "name": "Manager Room 3",
+      "seats": 0,
+      "x0": -17,
+      "x1": -13,
+      "z0": -11,
+      "z1": -6.5
+     },
+     {
+      "door": "s",
+      "kind": "cabin",
+      "name": "E4",
+      "seats": 4,
+      "x0": -13,
+      "x1": -9,
+      "z0": -11,
+      "z1": -6.5
+     },
+     {
+      "door": "s",
+      "kind": "cabin",
+      "name": "E5",
+      "seats": 4,
+      "x0": -9,
+      "x1": -5,
+      "z0": -11,
+      "z1": -6.5
+     },
+     {
+      "door": "s",
+      "kind": "cabin",
+      "name": "F4",
+      "seats": 4,
+      "x0": -5,
+      "x1": -1,
+      "z0": -11,
+      "z1": -6.5
+     },
+     {
+      "door": "s",
+      "kind": "cabin",
+      "name": "F5",
+      "seats": 4,
+      "x0": -1,
+      "x1": 3,
+      "z0": -11,
+      "z1": -6.5
+     },
+     {
+      "door": "s",
+      "kind": "meeting",
+      "name": "Meeting Room 2",
+      "seats": 0,
+      "x0": 3,
+      "x1": 9,
+      "z0": -11,
+      "z1": -6.5
+     },
+     {
+      "door": "s",
+      "kind": "cabin",
+      "name": "G3",
+      "seats": 4,
+      "x0": 9,
+      "x1": 13,
+      "z0": -11,
+      "z1": -6.5
+     },
+     {
+      "door": "s",
+      "kind": "manager",
+      "name": "Manager Room 4",
+      "seats": 0,
+      "x0": 13,
+      "x1": 17,
+      "z0": -11,
+      "z1": -6.5
+     },
+     {
+      "door": "n",
+      "kind": "cabin",
+      "name": "G4",
+      "seats": 4,
+      "x0": -15,
+      "x1": -11,
+      "z0": -4.2,
+      "z1": 0.3
+     },
+     {
+      "door": "n",
+      "kind": "cabin",
+      "name": "H4",
+      "seats": 4,
+      "x0": -11,
+      "x1": -7,
+      "z0": -4.2,
+      "z1": 0.3
+     },
+     {
+      "door": "n",
+      "kind": "cabin",
+      "name": "H5",
+      "seats": 4,
+      "x0": -7,
+      "x1": -3,
+      "z0": -4.2,
+      "z1": 0.3
+     },
+     {
+      "door": "s",
+      "kind": "room",
+      "name": "Server Room",
+      "seats": 0,
+      "x0": -1,
+      "x1": 3,
+      "z0": -4.2,
+      "z1": 0.3
+     },
+     {
+      "door": "n",
+      "kind": "cabin",
+      "name": "H6",
+      "seats": 4,
+      "x0": 5,
+      "x1": 9,
+      "z0": -4.2,
+      "z1": 0.3
+     },
+     {
+      "door": "n",
+      "kind": "cabin",
+      "name": "E6",
+      "seats": 4,
+      "x0": 9,
+      "x1": 13,
+      "z0": -4.2,
+      "z1": 0.3
+     },
+     {
+      "door": "n",
+      "kind": "meeting",
+      "name": "Board Room",
+      "seats": 0,
+      "x0": -17,
+      "x1": -9,
+      "z0": 5,
+      "z1": 11
+     },
+     {
+      "door": "n",
+      "kind": "meeting",
+      "name": "Training Room",
+      "seats": 0,
+      "x0": -9,
+      "x1": -2,
+      "z0": 5,
+      "z1": 11
+     },
+     {
+      "door": "n",
+      "kind": "pantry",
+      "name": "Cafeteria",
+      "seats": 0,
+      "x0": 6,
+      "x1": 11,
+      "z0": 5,
+      "z1": 11
+     },
+     {
+      "door": "n",
+      "kind": "restroom",
+      "name": "Restroom (Men)",
+      "seats": 0,
+      "x0": 11,
+      "x1": 14,
+      "z0": 5,
+      "z1": 11
+     },
+     {
+      "door": "n",
+      "kind": "restroom",
+      "name": "Restroom (Women)",
+      "seats": 0,
+      "x0": 14,
+      "x1": 17,
+      "z0": 5,
+      "z1": 11
+     }
+    ],
+    "safety": [
+     {
+      "face": "n",
+      "id": "FE-A11",
+      "note": "Near the stairs",
+      "type": "ABC dry powder, 6 kg",
+      "x": -1.5,
+      "z": 11
+     },
+     {
+      "face": "w",
+      "id": "FE-A12",
+      "note": "Beside the fire exit",
+      "type": "ABC dry powder, 6 kg",
+      "x": 17,
+      "z": -4
+     },
+     {
+      "face": "e",
+      "id": "FE-A13",
+      "note": "West corridor",
+      "type": "ABC dry powder, 6 kg",
+      "x": -17,
+      "z": 2.2
+     },
+     {
+      "face": "s",
+      "id": "FE-A14",
+      "note": "Outside the server room",
+      "type": "CO2, 4.5 kg",
+      "x": -0.4,
+      "z": 0.3
+     }
+    ],
+    "w": 34,
+    "wallH": 3,
+    "walls": [
+     [
+      -17,
+      -11,
+      17,
+      -11
+     ],
+     [
+      17,
+      -11,
+      17,
+      11
+     ],
+     [
+      17,
+      11,
+      -17,
+      11
+     ],
+     [
+      -17,
+      11,
+      -17,
+      -11
+     ]
+    ],
+    "windows": [
+     {
+      "w": 1.8,
+      "x": -15,
+      "z": -11
+     },
+     {
+      "w": 1.8,
+      "x": -11,
+      "z": -11
+     },
+     {
+      "w": 1.8,
+      "x": -7,
+      "z": -11
+     },
+     {
+      "w": 1.8,
+      "x": -3,
+      "z": -11
+     },
+     {
+      "w": 1.8,
+      "x": 3,
+      "z": -11
+     },
+     {
+      "w": 1.8,
+      "x": 7,
+      "z": -11
+     },
+     {
+      "w": 1.8,
+      "x": 11,
+      "z": -11
+     },
+     {
+      "w": 1.8,
+      "x": 15,
+      "z": -11
+     },
+     {
+      "w": 1.8,
+      "x": -14,
+      "z": 11
+     },
+     {
+      "w": 1.8,
+      "x": -11,
+      "z": 11
+     },
+     {
+      "w": 1.8,
+      "x": -6,
+      "z": 11
+     },
+     {
+      "w": 1.8,
+      "x": -1,
+      "z": 11
+     },
+     {
+      "w": 1.8,
+      "x": 1.5,
+      "z": 11
+     },
+     {
+      "w": 1.8,
+      "x": 8.5,
+      "z": 11
+     },
+     {
+      "w": 1.8,
+      "x": -17,
+      "z": -8.8
+     },
+     {
+      "w": 1.8,
+      "x": -17,
+      "z": -1.8
+     },
+     {
+      "w": 1.8,
+      "x": -17,
+      "z": 8
+     },
+     {
+      "w": 1.8,
+      "x": 17,
+      "z": -8.8
+     },
+     {
+      "w": 1.8,
+      "x": 17,
+      "z": 2
+     }
+    ]
+   }
+  ],
+  "name": "Block A",
+  "office": "Corporate Office-T",
+  "pos": {
+   "x": 0,
+   "z": 0
+  },
+  "published": true,
+  "stages": []
+ },
+ "block-c": {
+  "floors": [
+   {
+    "d": 30,
+    "doors": [
+     {
+      "kind": "door",
+      "w": 2.2,
+      "x": 0,
+      "z": 15
+     },
+     {
+      "kind": "fire",
+      "w": 1.4,
+      "x": 24,
+      "z": 12.5
+     }
+    ],
+    "equipment": [
+     {
+      "d": 0.8,
+      "h": 1.1,
+      "kind": "reception",
+      "name": "Reception",
+      "w": 3,
+      "x": 0,
+      "z": 10
+     }
+    ],
+    "id": "gf",
+    "name": "Ground Floor",
+    "racks": [],
+    "rooms": [
+     {
+      "door": "s",
+      "kind": "manager",
+      "name": "Manager Room 1",
+      "seats": 0,
+      "x0": -24,
+      "x1": -20,
+      "z0": -15,
+      "z1": -10.5
+     },
+     {
+      "door": "s",
+      "kind": "cabin",
+      "name": "A1",
+      "seats": 4,
+      "x0": -20,
+      "x1": -16,
+      "z0": -15,
+      "z1": -10.5
+     },
+     {
+      "door": "s",
+      "kind": "cabin",
+      "name": "A2",
+      "seats": 4,
+      "x0": -16,
+      "x1": -12,
+      "z0": -15,
+      "z1": -10.5
+     },
+     {
+      "door": "s",
+      "kind": "cabin",
+      "name": "A3",
+      "seats": 4,
+      "x0": -12,
+      "x1": -8,
+      "z0": -15,
+      "z1": -10.5
+     },
+     {
+      "door": "s",
+      "kind": "meeting",
+      "name": "Meeting Room 1",
+      "seats": 0,
+      "x0": -8,
+      "x1": -2,
+      "z0": -15,
+      "z1": -10.5
+     },
+     {
+      "door": "s",
+      "kind": "cabin",
+      "name": "A4",
+      "seats": 4,
+      "x0": -2,
+      "x1": 2,
+      "z0": -15,
+      "z1": -10.5
+     },
+     {
+      "door": "s",
+      "kind": "cabin",
+      "name": "A5",
+      "seats": 4,
+      "x0": 2,
+      "x1": 6,
+      "z0": -15,
+      "z1": -10.5
+     },
+     {
+      "door": "s",
+      "kind": "pantry",
+      "name": "Pantry",
+      "seats": 4,
+      "x0": 6,
+      "x1": 11,
+      "z0": -15,
+      "z1": -10.5
+     },
+     {
+      "door": "s",
+      "kind": "cabin",
+      "name": "B1",
+      "seats": 4,
+      "x0": 11,
+      "x1": 15,
+      "z0": -15,
+      "z1": -10.5
+     },
+     {
+      "door": "s",
+      "kind": "cabin",
+      "name": "B2",
+      "seats": 4,
+      "x0": 15,
+      "x1": 19,
+      "z0": -15,
+      "z1": -10.5
+     },
+     {
+      "door": "s",
+      "kind": "restroom",
+      "name": "Restroom (Men)",
+      "seats": 0,
+      "x0": 19,
+      "x1": 21.5,
+      "z0": -15,
+      "z1": -10.5
+     },
+     {
+      "door": "s",
+      "kind": "restroom",
+      "name": "Restroom (Women)",
+      "seats": 0,
+      "x0": 21.5,
+      "x1": 24,
+      "z0": -15,
+      "z1": -10.5
+     },
+     {
+      "door": "n",
+      "kind": "cabin",
+      "name": "B3",
+      "seats": 4,
+      "x0": -18,
+      "x1": -14,
+      "z0": -7.5,
+      "z1": -3
+     },
+     {
+      "door": "n",
+      "kind": "cabin",
+      "name": "B4",
+      "seats": 4,
+      "x0": -14,
+      "x1": -10,
+      "z0": -7.5,
+      "z1": -3
+     },
+     {
+      "door": "n",
+      "kind": "cabin",
+      "name": "B5",
+      "seats": 4,
+      "x0": -10,
+      "x1": -6,
+      "z0": -7.5,
+      "z1": -3
+     },
+     {
+      "door": "s",
+      "kind": "meeting",
+      "name": "Meeting Room 2",
+      "seats": 0,
+      "x0": -6,
+      "x1": 0,
+      "z0": -7.5,
+      "z1": -3
+     },
+     {
+      "door": "n",
+      "kind": "cabin",
+      "name": "C1",
+      "seats": 4,
+      "x0": 0,
+      "x1": 4,
+      "z0": -7.5,
+      "z1": -3
+     },
+     {
+      "door": "n",
+      "kind": "cabin",
+      "name": "C2",
+      "seats": 4,
+      "x0": 4,
+      "x1": 8,
+      "z0": -7.5,
+      "z1": -3
+     },
+     {
+      "door": "n",
+      "kind": "cabin",
+      "name": "C3",
+      "seats": 4,
+      "x0": 8,
+      "x1": 12,
+      "z0": -7.5,
+      "z1": -3
+     },
+     {
+      "door": "s",
+      "kind": "cabin",
+      "name": "C4",
+      "seats": 4,
+      "x0": -18,
+      "x1": -14,
+      "z0": 0.5,
+      "z1": 5
+     },
+     {
+      "door": "s",
+      "kind": "cabin",
+      "name": "C5",
+      "seats": 4,
+      "x0": -14,
+      "x1": -10,
+      "z0": 0.5,
+      "z1": 5
+     },
+     {
+      "door": "s",
+      "kind": "manager",
+      "name": "Manager Room 2",
+      "seats": 0,
+      "x0": -10,
+      "x1": -6,
+      "z0": 0.5,
+      "z1": 5
+     },
+     {
+      "door": "n",
+      "kind": "cabin",
+      "name": "D1",
+      "seats": 4,
+      "x0": -6,
+      "x1": -2,
+      "z0": 0.5,
+      "z1": 5
+     },
+     {
+      "door": "n",
+      "kind": "cabin",
+      "name": "D2",
+      "seats": 4,
+      "x0": -2,
+      "x1": 2,
+      "z0": 0.5,
+      "z1": 5
+     },
+     {
+      "door": "s",
+      "kind": "meeting",
+      "name": "Meeting Room 3",
+      "seats": 0,
+      "x0": 2,
+      "x1": 8,
+      "z0": 0.5,
+      "z1": 5
+     },
+     {
+      "door": "n",
+      "kind": "cabin",
+      "name": "D3",
+      "seats": 4,
+      "x0": 8,
+      "x1": 12,
+      "z0": 0.5,
+      "z1": 5
+     },
+     {
+      "door": "n",
+      "kind": "cabin",
+      "name": "D4",
+      "seats": 4,
+      "x0": 12,
+      "x1": 16,
+      "z0": 0.5,
+      "z1": 5
+     },
+     {
+      "door": "n",
+      "kind": "cabin",
+      "name": "D5",
+      "seats": 4,
+      "x0": 16,
+      "x1": 20,
+      "z0": 0.5,
+      "z1": 5
+     }
+    ],
+    "safety": [
+     {
+      "face": "n",
+      "id": "FE-01",
+      "note": "Beside the main entrance",
+      "type": "ABC dry powder, 6 kg",
+      "x": 1.9,
+      "z": 15
+     },
+     {
+      "face": "w",
+      "id": "FE-02",
+      "note": "Beside the fire exit",
+      "type": "ABC dry powder, 6 kg",
+      "x": 24,
+      "z": 14.2
+     },
+     {
+      "face": "e",
+      "id": "FE-03",
+      "note": "Inside the pantry",
+      "type": "CO2, 4.5 kg",
+      "x": 6,
+      "z": -11.5
+     },
+     {
+      "face": "s",
+      "id": "FE-04",
+      "note": "Outside Meeting Room 1",
+      "type": "ABC dry powder, 6 kg",
+      "x": -6.8,
+      "z": -10.5
+     },
+     {
+      "face": "s",
+      "id": "FE-05",
+      "note": "Outside the pantry",
+      "type": "ABC dry powder, 6 kg",
+      "x": 10.3,
+      "z": -10.5
+     },
+     {
+      "face": "n",
+      "id": "FE-06",
+      "note": "North side of Meeting Room 2",
+      "type": "ABC dry powder, 6 kg",
+      "x": -1,
+      "z": -7.5
+     },
+     {
+      "face": "s",
+      "id": "FE-07",
+      "note": "Outside Manager Room 2",
+      "type": "ABC dry powder, 6 kg",
+      "x": -7,
+      "z": 5
+     },
+     {
+      "face": "e",
+      "id": "FE-08",
+      "note": "East side of Meeting Room 3",
+      "type": "CO2, 4.5 kg",
+      "x": 8,
+      "z": 1.5
+     },
+     {
+      "face": "e",
+      "id": "FE-09",
+      "note": "West wall",
+      "type": "ABC dry powder, 6 kg",
+      "x": -24,
+      "z": -3.5
+     },
+     {
+      "face": "w",
+      "id": "FE-10",
+      "note": "East wall, near the restrooms",
+      "type": "ABC dry powder, 6 kg",
+      "x": 24,
+      "z": -3.5
+     }
+    ],
+    "stairs": [
+     {
+      "dir": "e",
+      "len": 5.32,
+      "w": 1.4,
+      "x": -14,
+      "z": 12
+     }
+    ],
+    "w": 48,
+    "wallH": 3,
+    "walls": [
+     [
+      -24,
+      -15,
+      24,
+      -15
+     ],
+     [
+      24,
+      -15,
+      24,
+      15
+     ],
+     [
+      24,
+      15,
+      -24,
+      15
+     ],
+     [
+      -24,
+      15,
+      -24,
+      -15
+     ]
+    ],
+    "windows": [
+     {
+      "w": 2.2,
+      "x": -22,
+      "z": -15
+     },
+     {
+      "w": 2.2,
+      "x": -18,
+      "z": -15
+     },
+     {
+      "w": 2.2,
+      "x": -14,
+      "z": -15
+     },
+     {
+      "w": 2.2,
+      "x": -10,
+      "z": -15
+     },
+     {
+      "w": 2.2,
+      "x": -6,
+      "z": -15
+     },
+     {
+      "w": 2.2,
+      "x": -2,
+      "z": -15
+     },
+     {
+      "w": 2.2,
+      "x": 2,
+      "z": -15
+     },
+     {
+      "w": 2.2,
+      "x": 6,
+      "z": -15
+     },
+     {
+      "w": 2.2,
+      "x": 10,
+      "z": -15
+     },
+     {
+      "w": 2.2,
+      "x": 14,
+      "z": -15
+     },
+     {
+      "w": 2.2,
+      "x": 18,
+      "z": -15
+     },
+     {
+      "w": 2.2,
+      "x": -24,
+      "z": -12.75
+     },
+     {
+      "w": 2.2,
+      "x": -24,
+      "z": -6
+     },
+     {
+      "w": 2.2,
+      "x": -24,
+      "z": -1
+     },
+     {
+      "w": 2.2,
+      "x": -24,
+      "z": 4
+     },
+     {
+      "w": 2.2,
+      "x": -24,
+      "z": 12.5
+     },
+     {
+      "w": 2.2,
+      "x": 24,
+      "z": -6
+     },
+     {
+      "w": 2.2,
+      "x": 24,
+      "z": -1
+     },
+     {
+      "w": 2.2,
+      "x": 24,
+      "z": 4
+     },
+     {
+      "w": 2.4,
+      "x": -20,
+      "z": 15
+     },
+     {
+      "w": 2.4,
+      "x": -14,
+      "z": 15
+     },
+     {
+      "w": 2.4,
+      "x": -8,
+      "z": 15
+     },
+     {
+      "w": 2.4,
+      "x": 8,
+      "z": 15
+     },
+     {
+      "w": 2.4,
+      "x": 14,
+      "z": 15
+     },
+     {
+      "w": 2.4,
+      "x": 20,
+      "z": 15
+     },
+     {
+      "w": 1.6,
+      "x": -4,
+      "z": 15
+     },
+     {
+      "w": 1.6,
+      "x": 4,
+      "z": 15
+     }
+    ]
+   },
+   {
+    "d": 30,
+    "doors": [
+     {
+      "kind": "fire",
+      "w": 1.4,
+      "x": 24,
+      "z": 12.5
+     }
+    ],
+    "equipment": [
+     {
+      "d": 0.8,
+      "h": 1.1,
+      "kind": "reception",
+      "name": "Lift lobby desk",
+      "w": 3,
+      "x": 0,
+      "z": 10
+     }
+    ],
+    "id": "ff",
+    "name": "First Floor",
+    "racks": [],
+    "rooms": [
+     {
+      "door": "s",
+      "kind": "manager",
+      "name": "Manager Room 3",
+      "seats": 0,
+      "x0": -24,
+      "x1": -20,
+      "z0": -15,
+      "z1": -10.5
+     },
+     {
+      "door": "s",
+      "kind": "cabin",
+      "name": "A1",
+      "seats": 4,
+      "x0": -20,
+      "x1": -16,
+      "z0": -15,
+      "z1": -10.5
+     },
+     {
+      "door": "s",
+      "kind": "cabin",
+      "name": "A2",
+      "seats": 4,
+      "x0": -16,
+      "x1": -12,
+      "z0": -15,
+      "z1": -10.5
+     },
+     {
+      "door": "s",
+      "kind": "cabin",
+      "name": "A3",
+      "seats": 4,
+      "x0": -12,
+      "x1": -8,
+      "z0": -15,
+      "z1": -10.5
+     },
+     {
+      "door": "s",
+      "kind": "meeting",
+      "name": "Meeting Room 4",
+      "seats": 0,
+      "x0": -8,
+      "x1": -2,
+      "z0": -15,
+      "z1": -10.5
+     },
+     {
+      "door": "s",
+      "kind": "cabin",
+      "name": "A4",
+      "seats": 4,
+      "x0": -2,
+      "x1": 2,
+      "z0": -15,
+      "z1": -10.5
+     },
+     {
+      "door": "s",
+      "kind": "cabin",
+      "name": "A5",
+      "seats": 4,
+      "x0": 2,
+      "x1": 6,
+      "z0": -15,
+      "z1": -10.5
+     },
+     {
+      "door": "s",
+      "kind": "pantry",
+      "name": "Pantry",
+      "seats": 4,
+      "x0": 6,
+      "x1": 11,
+      "z0": -15,
+      "z1": -10.5
+     },
+     {
+      "door": "s",
+      "kind": "cabin",
+      "name": "B1",
+      "seats": 4,
+      "x0": 11,
+      "x1": 15,
+      "z0": -15,
+      "z1": -10.5
+     },
+     {
+      "door": "s",
+      "kind": "cabin",
+      "name": "B2",
+      "seats": 4,
+      "x0": 15,
+      "x1": 19,
+      "z0": -15,
+      "z1": -10.5
+     },
+     {
+      "door": "s",
+      "kind": "restroom",
+      "name": "Restroom (Men)",
+      "seats": 0,
+      "x0": 19,
+      "x1": 21.5,
+      "z0": -15,
+      "z1": -10.5
+     },
+     {
+      "door": "s",
+      "kind": "restroom",
+      "name": "Restroom (Women)",
+      "seats": 0,
+      "x0": 21.5,
+      "x1": 24,
+      "z0": -15,
+      "z1": -10.5
+     },
+     {
+      "door": "n",
+      "kind": "cabin",
+      "name": "B3",
+      "seats": 4,
+      "x0": -18,
+      "x1": -14,
+      "z0": -7.5,
+      "z1": -3
+     },
+     {
+      "door": "n",
+      "kind": "cabin",
+      "name": "B4",
+      "seats": 4,
+      "x0": -14,
+      "x1": -10,
+      "z0": -7.5,
+      "z1": -3
+     },
+     {
+      "door": "n",
+      "kind": "cabin",
+      "name": "B5",
+      "seats": 4,
+      "x0": -10,
+      "x1": -6,
+      "z0": -7.5,
+      "z1": -3
+     },
+     {
+      "door": "s",
+      "kind": "meeting",
+      "name": "Meeting Room 5",
+      "seats": 0,
+      "x0": -6,
+      "x1": 0,
+      "z0": -7.5,
+      "z1": -3
+     },
+     {
+      "door": "n",
+      "kind": "cabin",
+      "name": "C1",
+      "seats": 4,
+      "x0": 0,
+      "x1": 4,
+      "z0": -7.5,
+      "z1": -3
+     },
+     {
+      "door": "n",
+      "kind": "cabin",
+      "name": "C2",
+      "seats": 4,
+      "x0": 4,
+      "x1": 8,
+      "z0": -7.5,
+      "z1": -3
+     },
+     {
+      "door": "n",
+      "kind": "cabin",
+      "name": "C3",
+      "seats": 4,
+      "x0": 8,
+      "x1": 12,
+      "z0": -7.5,
+      "z1": -3
+     },
+     {
+      "door": "s",
+      "kind": "cabin",
+      "name": "C4",
+      "seats": 4,
+      "x0": -18,
+      "x1": -14,
+      "z0": 0.5,
+      "z1": 5
+     },
+     {
+      "door": "s",
+      "kind": "cabin",
+      "name": "C5",
+      "seats": 4,
+      "x0": -14,
+      "x1": -10,
+      "z0": 0.5,
+      "z1": 5
+     },
+     {
+      "door": "s",
+      "kind": "manager",
+      "name": "Manager Room 4",
+      "seats": 0,
+      "x0": -10,
+      "x1": -6,
+      "z0": 0.5,
+      "z1": 5
+     },
+     {
+      "door": "n",
+      "kind": "cabin",
+      "name": "D1",
+      "seats": 4,
+      "x0": -6,
+      "x1": -2,
+      "z0": 0.5,
+      "z1": 5
+     },
+     {
+      "door": "n",
+      "kind": "cabin",
+      "name": "D2",
+      "seats": 4,
+      "x0": -2,
+      "x1": 2,
+      "z0": 0.5,
+      "z1": 5
+     },
+     {
+      "door": "s",
+      "kind": "meeting",
+      "name": "Meeting Room 6",
+      "seats": 0,
+      "x0": 2,
+      "x1": 8,
+      "z0": 0.5,
+      "z1": 5
+     },
+     {
+      "door": "n",
+      "kind": "cabin",
+      "name": "D3",
+      "seats": 4,
+      "x0": 8,
+      "x1": 12,
+      "z0": 0.5,
+      "z1": 5
+     },
+     {
+      "door": "n",
+      "kind": "cabin",
+      "name": "D4",
+      "seats": 4,
+      "x0": 12,
+      "x1": 16,
+      "z0": 0.5,
+      "z1": 5
+     },
+     {
+      "door": "n",
+      "kind": "cabin",
+      "name": "D5",
+      "seats": 4,
+      "x0": 16,
+      "x1": 20,
+      "z0": 0.5,
+      "z1": 5
+     }
+    ],
+    "safety": [
+     {
+      "face": "n",
+      "id": "FE-11",
+      "note": "Beside the main entrance",
+      "type": "ABC dry powder, 6 kg",
+      "x": 1.9,
+      "z": 15
+     },
+     {
+      "face": "w",
+      "id": "FE-12",
+      "note": "Beside the fire exit",
+      "type": "ABC dry powder, 6 kg",
+      "x": 24,
+      "z": 14.2
+     },
+     {
+      "face": "e",
+      "id": "FE-13",
+      "note": "Inside the pantry",
+      "type": "CO2, 4.5 kg",
+      "x": 6,
+      "z": -11.5
+     },
+     {
+      "face": "s",
+      "id": "FE-14",
+      "note": "Outside Meeting Room 1",
+      "type": "ABC dry powder, 6 kg",
+      "x": -6.8,
+      "z": -10.5
+     },
+     {
+      "face": "s",
+      "id": "FE-15",
+      "note": "Outside the pantry",
+      "type": "ABC dry powder, 6 kg",
+      "x": 10.3,
+      "z": -10.5
+     },
+     {
+      "face": "n",
+      "id": "FE-16",
+      "note": "North side of Meeting Room 2",
+      "type": "ABC dry powder, 6 kg",
+      "x": -1,
+      "z": -7.5
+     },
+     {
+      "face": "s",
+      "id": "FE-17",
+      "note": "Outside Manager Room 2",
+      "type": "ABC dry powder, 6 kg",
+      "x": -7,
+      "z": 5
+     },
+     {
+      "face": "e",
+      "id": "FE-18",
+      "note": "East side of Meeting Room 3",
+      "type": "CO2, 4.5 kg",
+      "x": 8,
+      "z": 1.5
+     },
+     {
+      "face": "e",
+      "id": "FE-19",
+      "note": "West wall",
+      "type": "ABC dry powder, 6 kg",
+      "x": -24,
+      "z": -3.5
+     },
+     {
+      "face": "w",
+      "id": "FE-20",
+      "note": "East wall, near the restrooms",
+      "type": "ABC dry powder, 6 kg",
+      "x": 24,
+      "z": -3.5
+     }
+    ],
+    "w": 48,
+    "wallH": 3,
+    "walls": [
+     [
+      -24,
+      -15,
+      24,
+      -15
+     ],
+     [
+      24,
+      -15,
+      24,
+      15
+     ],
+     [
+      24,
+      15,
+      -24,
+      15
+     ],
+     [
+      -24,
+      15,
+      -24,
+      -15
+     ]
+    ],
+    "windows": [
+     {
+      "w": 2.2,
+      "x": -22,
+      "z": -15
+     },
+     {
+      "w": 2.2,
+      "x": -18,
+      "z": -15
+     },
+     {
+      "w": 2.2,
+      "x": -14,
+      "z": -15
+     },
+     {
+      "w": 2.2,
+      "x": -10,
+      "z": -15
+     },
+     {
+      "w": 2.2,
+      "x": -6,
+      "z": -15
+     },
+     {
+      "w": 2.2,
+      "x": -2,
+      "z": -15
+     },
+     {
+      "w": 2.2,
+      "x": 2,
+      "z": -15
+     },
+     {
+      "w": 2.2,
+      "x": 6,
+      "z": -15
+     },
+     {
+      "w": 2.2,
+      "x": 10,
+      "z": -15
+     },
+     {
+      "w": 2.2,
+      "x": 14,
+      "z": -15
+     },
+     {
+      "w": 2.2,
+      "x": 18,
+      "z": -15
+     },
+     {
+      "w": 2.2,
+      "x": -24,
+      "z": -12.75
+     },
+     {
+      "w": 2.2,
+      "x": -24,
+      "z": -6
+     },
+     {
+      "w": 2.2,
+      "x": -24,
+      "z": -1
+     },
+     {
+      "w": 2.2,
+      "x": -24,
+      "z": 4
+     },
+     {
+      "w": 2.2,
+      "x": -24,
+      "z": 12.5
+     },
+     {
+      "w": 2.2,
+      "x": 24,
+      "z": -6
+     },
+     {
+      "w": 2.2,
+      "x": 24,
+      "z": -1
+     },
+     {
+      "w": 2.2,
+      "x": 24,
+      "z": 4
+     },
+     {
+      "w": 2.4,
+      "x": -20,
+      "z": 15
+     },
+     {
+      "w": 2.4,
+      "x": -14,
+      "z": 15
+     },
+     {
+      "w": 2.4,
+      "x": -8,
+      "z": 15
+     },
+     {
+      "w": 2.4,
+      "x": 8,
+      "z": 15
+     },
+     {
+      "w": 2.4,
+      "x": 14,
+      "z": 15
+     },
+     {
+      "w": 2.4,
+      "x": 20,
+      "z": 15
+     },
+     {
+      "w": 1.6,
+      "x": -4,
+      "z": 15
+     },
+     {
+      "w": 1.6,
+      "x": 4,
+      "z": 15
+     }
+    ]
+   }
+  ],
+  "name": "Block C",
+  "office": "Corporate Office-T",
+  "pos": {
+   "x": 21,
+   "z": -40
+  },
+  "published": true,
+  "stages": []
+ }
+}
